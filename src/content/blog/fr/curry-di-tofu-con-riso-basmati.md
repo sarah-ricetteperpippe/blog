@@ -40,7 +40,7 @@ translationKey: "curry-di-tofu-con-riso-basmati"
 **Pour le riz :**
 - 2 tasses à café de riz basmati
 - 3 tasses à café d'eau
-- 1 pincée de sel
+- ¼ de cuillère à café de sel fin
 
 ## Préparation
 
@@ -72,7 +72,7 @@ Avec 1 cuillère à soupe d'huile dans une poêle, fais sauter le tofu quelques 
 ### Riz basmati (méthode par absorption)
 
 1. Rince le riz à l'eau courante jusqu'à ce qu'elle soit presque claire.
-2. Mets-le dans une casserole avec 3 tasses d'eau et une pincée de sel. Couvre.
+2. Mets-le dans une casserole avec 3 tasses d'eau et ¼ de cuillère à café de sel fin. Couvre.
 3. Fais cuire à feu doux pendant 10–12 minutes sans jamais soulever le couvercle.
 4. Éteins le feu et laisse reposer 5 minutes à couvert. Égraine à la fourchette.
 

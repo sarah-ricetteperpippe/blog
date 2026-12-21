@@ -26,7 +26,7 @@ translationKey: "torta-soffice-al-latte-di-cocco"
 - 150g (5.3 oz) sugar
 - 80g (2.8 oz) sunflower oil
 - 1 packet of baking powder (16g / 0.6 oz)
-- 1 pinch of salt
+- 1 teaspoon tip of salt
 - (Optional) 120g (4.2 oz) chocolate chips
 - (Optional) vanilla or lemon zest
 

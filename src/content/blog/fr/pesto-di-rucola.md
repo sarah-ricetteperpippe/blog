@@ -25,10 +25,10 @@ translationKey: "pesto-di-rucola"
 - ½ verre d'huile d'olive extra vierge
 - 50 g de fromage râpé
 - ½ gousse d'ail
-- 1 pincée de sel
+- ¼ de cuillère à café pas tout à fait pleine de sel fin (le fromage est déjà salé)
 
 ## Préparation
 
 1. **Mixe.** Mets dans le mixeur la roquette, les noix, le fromage, l'ail et le sel. Commence à mixer en versant l'huile **en filet** jusqu'à obtenir une crème lisse et dense.
 
-2. **Ajuste la consistance.** Si le pesto est trop épais, ajoute encore à peine 1 cuillère à café d'huile ou d'eau froide.
+2. **Ajuste la consistance.** Si le pesto est trop épais, ajoute encore à peine 1 cuillère à café d'huile ou d'eau froide. Goûte et rectifie le sel.

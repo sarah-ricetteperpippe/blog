@@ -24,7 +24,7 @@ translationKey: "alberelli-natalizi-di-brie-o-camembert"
 
 - 1 wheel of brie or camembert
 - 20g (0.7 oz) coarsely chopped nuts (walnuts, hazelnuts or almonds)
-- (Optional) 1–2 tbsp honey or maple syrup _(just to help the nuts stick)_
+- (Optional) 1–2 tbsp honey or maple/agave syrup _(just to help the nuts stick)_
 - 12 salted sticks or mini pretzels
 - 2 sprigs of fresh rosemary (snip as much as you like, to decorate the plate)
 

@@ -23,7 +23,7 @@ translationKey: "torta-di-albumi-e-cacao"
 ## Ingredienti
 
 - 2 albumi
-- 1 pizzico di sale
+- 1 puntina di cucchiaino di sale
 - 90 g di zucchero
 - 120 g di farina 00
 - ½ bustina di lievito per dolci
@@ -35,7 +35,7 @@ translationKey: "torta-di-albumi-e-cacao"
 
 ## Procedimento
 
-1. **Monta gli albumi.** Metti i 2 albumi in una ciotola capiente con un pizzico di sale e monta con le fruste elettriche fino a neve ferma.
+1. **Monta gli albumi.** Metti i 2 albumi in una ciotola capiente con 1 puntina di cucchiaino di sale e monta con le fruste elettriche fino a neve ferma.
 2. **Prepara gli ingredienti secchi.** In un'altra ciotola setaccia la farina con il lievito. Aggiungi lo zucchero e il cacao, poi mescola bene.
 3. **Unisci gli ingredienti liquidi.** Versa l'olio di semi e lo yogurt. Mescola con una spatola fino a ottenere un composto omogeneo e cremoso.
 4. **Incorpora gli albumi.** Aggiungi gli albumi montati poco alla volta, mescolando dal basso verso l'alto per mantenere l'impasto soffice. Se usi le gocce di cioccolato, aggiungile ora.
