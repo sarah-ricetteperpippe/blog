@@ -25,7 +25,7 @@ translationKey: "torta-soffice-al-latte-di-cocco"
 - 150 g di zucchero
 - 80 g di olio di semi
 - 1 bustina di lievito per dolci (16 g)
-- 1 pizzico di sale
+- 1 puntina di cucchiaino di sale
 - (Opzionale) 120 g di gocce di cioccolato
 - (Opzionale) vaniglia o scorza di limone
 

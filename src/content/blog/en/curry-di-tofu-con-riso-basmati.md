@@ -40,7 +40,7 @@ translationKey: "curry-di-tofu-con-riso-basmati"
 **For the rice:**
 - 2 espresso cups of basmati rice
 - 3 espresso cups of water
-- 1 pinch of salt
+- ¼ teaspoon fine salt
 
 ## Method
 
@@ -72,7 +72,7 @@ In a pan with 1 tablespoon of oil, toast the tofu for a few minutes until lightl
 ### Basmati rice (absorption method)
 
 1. Rinse the rice under running water until it runs almost clear.
-2. Put it in a pot with 3 espresso cups of water and a pinch of salt. Cover with a lid.
+2. Put it in a pot with 3 espresso cups of water and ¼ teaspoon of fine salt. Cover with a lid.
 3. Cook on low heat for 10–12 minutes — don't lift the lid.
 4. Turn off the heat and let it rest, covered, for 5 minutes. Fluff with a fork.
 

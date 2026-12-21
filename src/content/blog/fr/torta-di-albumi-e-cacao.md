@@ -24,7 +24,7 @@ translationKey: "torta-di-albumi-e-cacao"
 ## Ingrédients
 
 - 2 blancs d'œufs
-- 1 pincée de sel
+- 1 pointe de cuillère à café de sel
 - 90 g de sucre
 - 120 g de farine T45
 - ½ sachet de levure chimique
@@ -36,7 +36,7 @@ translationKey: "torta-di-albumi-e-cacao"
 
 ## Préparation
 
-1. **Monte les blancs.** Mets les 2 blancs dans un grand saladier avec une pincée de sel et monte-les au fouet électrique jusqu'à neige ferme.
+1. **Monte les blancs.** Mets les 2 blancs dans un grand saladier avec 1 pointe de cuillère à café de sel et monte-les au fouet électrique jusqu'à neige ferme.
 2. **Prépare les ingrédients secs.** Dans un autre saladier, tamise la farine avec la levure. Ajoute le sucre et le cacao, puis mélange bien.
 3. **Incorpore les liquides.** Verse l'huile et le yaourt. Mélange à la spatule jusqu'à obtenir un appareil lisse et crémeux.
 4. **Incorpore les blancs.** Ajoute les blancs montés petit à petit, en mélangeant de bas en haut pour garder une pâte aérée. Si tu utilises les pépites de chocolat, ajoute-les maintenant.

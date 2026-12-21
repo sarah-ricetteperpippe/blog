@@ -31,7 +31,7 @@ translationKey: "chocolate-chip-cookies"
 - 1 œuf
 - 170 g de farine T45
 - ½ cuillère à café de bicarbonate (ou 1 petite cuillère à café de levure chimique)
-- 1 bonne pincée de sel
+- 1 bonne pointe de cuillère à café de sel
 - 120 g de chocolat noir coupé au couteau
 
 ## Préparation

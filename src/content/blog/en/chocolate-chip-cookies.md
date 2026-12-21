@@ -31,7 +31,7 @@ translationKey: "chocolate-chip-cookies"
 - 1 egg
 - 170g (6.0 oz) plain (00) flour
 - ½ teaspoon baking soda (or a scant teaspoon of baking powder)
-- 1 generous pinch of salt
+- 1 generous teaspoon tip of salt
 - 120g (4.2 oz) dark chocolate, roughly chopped with a knife
 
 ## Method

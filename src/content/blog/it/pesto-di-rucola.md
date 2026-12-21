@@ -24,10 +24,10 @@ translationKey: "pesto-di-rucola"
 - ½ bicchiere di olio extravergine d'oliva
 - 50 g di formaggio grattugiato
 - ½ spicchio d'aglio
-- 1 pizzico di sale
+- ¼ di cucchiaino scarso di sale fino (il formaggio è già sapido)
 
 ## Procedimento
 
 1. **Frulla.** Metti nel mixer la rucola, le noci, il formaggio, l'aglio e il sale. Inizia a frullare versando l'olio **a filo** fino a ottenere una crema liscia e densa.
 
-2. **Regola la consistenza.** Se il pesto è troppo denso, aggiungi ancora 1 cucchiaino scarso di olio o di acqua fredda.
+2. **Regola la consistenza.** Se il pesto è troppo denso, aggiungi ancora 1 cucchiaino scarso di olio o di acqua fredda. Assaggia e regola di sale.

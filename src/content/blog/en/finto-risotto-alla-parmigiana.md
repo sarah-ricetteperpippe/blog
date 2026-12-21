@@ -30,7 +30,7 @@ In theory it should be made with Parmesan, but if you use another grating cheese
 - 700ml (23.7 fl oz) hot [vegetable broth](/en/blog/brodo-vegetale-base/) (keep a few extra ladlefuls handy: my recipe makes about 1.5L / 6.3 cups)
 - 40g (1.4 oz) grated cheese
 - 25g (0.9 oz) vegan butter
-- 2 pinches of fine salt (maybe 1 more after tasting)
+- 1 scant ¼ teaspoon fine salt (the broth and cheese are already salty; maybe 1 more pinch after tasting)
 - (Optional) 4 turns of the pepper mill (2 per plate)
 
 ## Method
@@ -38,6 +38,6 @@ In theory it should be made with Parmesan, but if you use another grating cheese
 1. **Onion base:** finely chop ½ a white onion and let it soften in a saucepan with 1 tablespoon of oil (or 1 small pat of vegan butter) over low heat, until soft and translucent. It shouldn't color.
 2. **Rice:** add the rice and stir for 1–2 minutes over medium heat.
 3. **Cooking:** cover the rice with hot broth and bring to a boil. Keep cooking over medium heat, adding more broth as it gets absorbed and stirring often.
-4. **Salt:** toward the end, taste, add 2 pinches of salt, then taste again (remember the cheese already brings savoriness).
+4. **Salt:** toward the end, taste, add 1 scant ¼ teaspoon of salt, then taste again and adjust (remember the cheese already brings savoriness).
 5. **Finish off the heat:** when the rice is cooked but still loose and moist, not soupy, turn off the heat. Add 25g (0.9 oz) vegan butter and 40g (1.4 oz) grated cheese. Stir vigorously until glossy and creamy.
 6. **Finish:** if you like, add 2 turns of the pepper mill per plate. Serve right away.

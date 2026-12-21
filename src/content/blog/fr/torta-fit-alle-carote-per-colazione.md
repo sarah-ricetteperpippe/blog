@@ -33,7 +33,7 @@ translationKey: "torta-fit-alle-carote-per-colazione"
 - 2 cuillères à soupe rases (environ 25 g) d'huile végétale neutre
 - 1 sachet (16 g) de levure chimique
 - le zeste râpé d'une mandarine ou d'une orange
-- 1 pincée de sel
+- 1 pointe de cuillère à café de sel
 - sucre glace pour la finition
 
 ## Préparation
@@ -41,7 +41,7 @@ translationKey: "torta-fit-alle-carote-per-colazione"
 1. Dans un saladier, fouette 2 œufs avec 100 g de sucre au fouet électrique pendant 3 à 4 minutes, jusqu'à ce que le mélange blanchisse et devienne mousseux.
 2. Mixe 180 g de carottes avec le zeste de mandarine ou d'orange jusqu'à obtenir un hachis fin.
 3. Ajoute les carottes au mélange aux œufs et mélange. Ajoute 80 g de lait et 2 cuillères à soupe d'huile.
-4. Tamise ensemble la farine, la fécule, la levure et une pincée de sel. Incorpore-les peu à peu en mélangeant délicatement. La pâte doit être lisse et souple.
+4. Tamise ensemble la farine, la fécule, la levure et 1 pointe de cuillère à café de sel. Incorpore-les peu à peu en mélangeant délicatement. La pâte doit être lisse et souple.
 5. Tapisse un moule de 20 à 22 cm de papier cuisson. Verse la pâte et lisse la surface.
 6. Cuis au four statique préchauffé à 180 °C pendant environ 30 minutes. Fais le test du cure-dent : il doit ressortir sec.
 7. Laisse refroidir 10 à 15 minutes dans le moule, démoule, et saupoudre de sucre glace seulement quand le gâteau est complètement froid.

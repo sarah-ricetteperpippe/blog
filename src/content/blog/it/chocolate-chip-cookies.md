@@ -30,7 +30,7 @@ translationKey: "chocolate-chip-cookies"
 - 1 uovo
 - 170 g farina 00
 - ½ cucchiaino bicarbonato (oppure 1 cucchiaino scarso di lievito per dolci)
-- 1 pizzico abbondante di sale
+- 1 puntina abbondante di cucchiaino di sale
 - 120 g cioccolato fondente tagliato a coltello
 
 ## Procedimento

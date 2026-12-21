@@ -25,10 +25,10 @@ translationKey: "pesto-di-rucola"
 - ½ glass of extra virgin olive oil
 - 50g (1.8 oz) grated cheese
 - ½ garlic clove
-- 1 pinch of salt
+- 1 scant ¼ teaspoon fine salt (the cheese is already salty)
 
 ## Method
 
 1. **Blend.** Put the arugula, walnuts, cheese, garlic and salt in the processor. Start blending and trickle in the oil **slowly** until you get a smooth, thick cream.
 
-2. **Adjust the texture.** If the pesto is too thick, add up to 1 scant teaspoon more of oil or cold water.
+2. **Adjust the texture.** If the pesto is too thick, add up to 1 scant teaspoon more of oil or cold water. Taste and adjust the salt.

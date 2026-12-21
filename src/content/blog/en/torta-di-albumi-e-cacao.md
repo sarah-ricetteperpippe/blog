@@ -24,7 +24,7 @@ translationKey: "torta-di-albumi-e-cacao"
 ## Ingredients
 
 - 2 egg whites
-- 1 pinch of salt
+- 1 teaspoon tip of salt
 - 90g (3.2 oz) sugar
 - 120g (4.2 oz) all-purpose flour
 - ½ packet of baking powder
@@ -36,7 +36,7 @@ translationKey: "torta-di-albumi-e-cacao"
 
 ## Method
 
-1. **Whip the egg whites.** Put the 2 egg whites in a large bowl with a pinch of salt and beat with an electric mixer until they hold stiff peaks.
+1. **Whip the egg whites.** Put the 2 egg whites in a large bowl with 1 teaspoon tip of salt and beat with an electric mixer until they hold stiff peaks.
 2. **Prep the dry ingredients.** In another bowl, sift the flour with the baking powder. Add the sugar and cocoa, then mix well.
 3. **Add the wet ingredients.** Pour in the sunflower oil and yogurt. Mix with a spatula until smooth and creamy.
 4. **Fold in the egg whites.** Add the whipped egg whites a little at a time, folding from the bottom up to keep the batter airy. If you're using chocolate chips, add them now.
